@@ -1,0 +1,1 @@
+ C:\\Users\\Administrator\\Documents\\MyProjectFlutter\\food_order\\.dart_tool\\flutter_build\\d5922c12dbfd10d0a40bfe721342ef97\\native_assets.json: 
